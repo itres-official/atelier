@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ITRÉS — бесшовное бельё · наборы по 3 шт.</title>
+<meta name="description" content="ITRÉS — бесшовные стринги. Шесть оттенков, наборы по 3 шт., размеры S · M · L. Только на Wildberries.">
+<link rel="icon" type="image/png" href="images/logo-taupe.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@400;500;600&display=swap">
+<style>
+:root{
+  --ivory:#F6F1EA; --sand:#ECE3D7; --linen:#E2D6C6; --taupe:#A38B78; --taupe-d:#7E6A5B;
+  --cocoa:#3A2F29; --ink:#2E2622; --muted:#7A6D64; --line:#D9CCBC;
+  --fd:"Cormorant Garamond", "Times New Roman", serif; --fb:"Manrope", system-ui, sans-serif;
+  --r:22px; --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--fb);font-size:16px;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%} a{color:inherit} button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--taupe-d);margin:0 0 14px;font-weight:600}
+h1,h2,h3{font-family:var(--fd);font-weight:300;line-height:1.02;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(42px,6vw,80px)} h2 em,h1 em{font-style:italic;color:var(--taupe-d)}
+h3{font-size:clamp(30px,3.2vw,40px);font-weight:400}
+.muted{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;background:var(--cocoa);color:var(--ivory);text-decoration:none;font-weight:600;font-size:14px;letter-spacing:.06em;border:1px solid var(--cocoa);transition:background .25s,color .25s}
+.btn:hover{background:var(--taupe-d);border-color:var(--taupe-d)}
+.btn.ghost{background:transparent;color:var(--cocoa)} .btn.ghost:hover{background:var(--cocoa);color:var(--ivory)}
+section{padding:clamp(72px,10vw,140px) 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(32px,5vw,56px)}
+.head p.muted{max-width:440px;margin:0}
+
+/* ticker */
+.tick{background:var(--cocoa);color:var(--sand);overflow:hidden;white-space:nowrap;font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding:10px 0}
+.tick div{display:inline-flex;gap:26px;animation:tk 48s linear infinite;padding-left:26px}
+.tick b{color:var(--taupe);font-weight:400}
+@keyframes tk{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tick div{animation:none}}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--ivory) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:24px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:44px;height:44px}
+.brand span{font-family:"Playfair Display",var(--fd);font-size:22px;letter-spacing:.35em;font-weight:400;padding-left:.35em}
+nav{display:flex;gap:28px;margin-left:auto;font-size:14px}
+nav a{text-decoration:none;color:var(--muted);transition:color .2s} nav a:hover{color:var(--ink)}
+.lang{border:1px solid var(--line);background:none;border-radius:999px;height:36px;padding:0 14px;font-size:12px;letter-spacing:.14em;font-weight:600}
+.bar .btn{min-height:42px;padding:0 20px;font-size:13px}
+.chips{display:none}
+
+/* hero */
+.hero{padding:clamp(40px,6vw,80px) 0 clamp(56px,8vw,110px);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,6vw,96px);align-items:center}
+.wm{position:absolute;left:-6vw;top:50%;transform:translateY(-50%);width:min(62vw,820px);opacity:.07;pointer-events:none}
+.hero-tx{position:relative}
+.hero h1{font-size:clamp(54px,8.2vw,120px)}
+.hero h1 small{display:block;font-family:var(--fb);font-size:13px;letter-spacing:.3em;text-transform:uppercase;font-weight:600;color:var(--taupe-d);margin-bottom:22px}
+.hero p.lead{font-size:clamp(16px,1.4vw,19px);color:var(--muted);max-width:480px;margin:28px 0 36px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.arch{position:relative;justify-self:end;width:100%;max-width:520px}
+.arch .ph{border-radius:999px 999px var(--r) var(--r);overflow:hidden;aspect-ratio:4/5.2;background:var(--sand)}
+.arch .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.arch .tag{position:absolute;left:-28px;bottom:42px;background:var(--ivory);border:1px solid var(--line);border-radius:16px;padding:14px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 18px 40px -20px rgba(58,47,41,.35)}
+.arch .tag img{width:36px;height:36px}
+.arch .tag b{display:block;font-family:var(--fd);font-size:22px;font-weight:500;line-height:1}
+.arch .tag span{font-size:12px;color:var(--muted);letter-spacing:.06em}
+
+/* stats */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--sand)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stats div div{padding:30px 0;text-align:center;border-left:1px solid var(--line)}
+.stats div div:first-child{border-left:0}
+.stats b{display:block;font-family:var(--fd);font-size:clamp(34px,4vw,52px);font-weight:300;line-height:1}
+.stats span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+
+/* sets */
+.sets{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,36px)}
+.set{background:#FBF8F4;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.set-im{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line)}
+.set-im img{aspect-ratio:3/4;object-fit:cover;width:100%;cursor:zoom-in}
+.set-tx{padding:clamp(22px,3vw,36px)}
+.set h3{margin-bottom:12px}
+.dots{display:flex;align-items:center;gap:6px;margin:0 0 14px;font-size:14px}
+.dots i{width:16px;height:16px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.dots span{margin-left:8px;color:var(--muted)}
+.meta{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--taupe-d);margin:18px 0 22px;font-weight:600}
+
+/* shades */
+.shade{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,80px);align-items:center}
+.stage{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--sand)}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .45s;cursor:zoom-in}
+.angs{position:absolute;left:16px;right:16px;bottom:16px;display:flex;gap:6px;background:color-mix(in srgb,var(--ivory) 82%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:999px;padding:5px}
+.ang{flex:1;border:0;background:none;border-radius:999px;height:40px;font-size:13px;color:var(--muted)}
+.ang.on{background:var(--cocoa);color:var(--ivory)}
+.sws{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 10px;margin:36px 0}
+.sw{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:10px;padding:6px}
+.sw i{width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.85) 0,rgba(255,255,255,.25) 16%,rgba(255,255,255,0) 34%),radial-gradient(circle at 50% 55%,var(--c) 55%,color-mix(in srgb,var(--c) 72%,#000) 100%);box-shadow:0 0 0 1px var(--line),0 10px 22px -12px rgba(58,47,41,.5);transition:transform .3s,box-shadow .3s}
+.sw span{font-size:13px;color:var(--muted)}
+.sw.on i{transform:scale(1.08);box-shadow:0 0 0 2px var(--ivory),0 0 0 3px var(--taupe-d),0 12px 26px -12px rgba(58,47,41,.6)}
+.sw.on span{color:var(--ink);font-weight:600}
+.cur{font-family:var(--fd);font-style:italic;font-size:clamp(40px,4.4vw,60px);font-weight:300;color:var(--taupe-d);line-height:1;margin:0 0 6px}
+
+/* cut */
+.cut{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
+.cmp{position:relative;aspect-ratio:1;border-radius:var(--r);overflow:hidden;background:var(--sand);touch-action:pan-y}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .top{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.cmp .hand{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:var(--ivory);transform:translateX(-1px);pointer-events:none}
+.cmp .hand::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:var(--ivory);display:grid;place-items:center;color:var(--cocoa);box-shadow:0 8px 20px -8px rgba(0,0,0,.4)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp .lb{position:absolute;top:16px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;background:color-mix(in srgb,var(--ivory) 85%,transparent);padding:6px 12px;border-radius:999px;pointer-events:none}
+.spec{margin:32px 0 0;border-top:1px solid var(--line)}
+.spec div{display:grid;grid-template-columns:180px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+.spec dt{color:var(--muted);font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding-top:3px}
+.spec dd{margin:0}
+
+/* size */
+.size{background:var(--sand)}
+.quiz{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(20px,3vw,36px)}
+.qs{display:grid;gap:22px}
+.q p{margin:0 0 10px;font-weight:600;font-size:14px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{border:1px solid var(--line);background:var(--ivory);border-radius:999px;min-height:46px;padding:0 20px;font-size:14px;transition:all .2s}
+.opt.on{background:var(--cocoa);color:var(--ivory);border-color:var(--cocoa)}
+.res{background:var(--cocoa);color:var(--ivory);border-radius:var(--r);padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;justify-content:space-between;gap:22px;position:relative;overflow:hidden}
+.res img.bg{position:absolute;right:-60px;bottom:-60px;width:240px;opacity:.12}
+.res .k{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--linen)}
+.res .v{font-family:var(--fd);font-size:clamp(56px,7vw,92px);line-height:1;font-weight:300}
+.res .s{font-family:var(--fd);font-size:30px;font-style:italic;line-height:1.1}
+.res .btn{background:var(--ivory);color:var(--cocoa);border-color:var(--ivory);align-self:flex-start;position:relative}
+table{width:100%;border-collapse:collapse;margin-top:clamp(28px,4vw,48px);font-size:15px;background:var(--ivory);border-radius:var(--r);overflow:hidden}
+th,td{padding:16px 20px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
+td:first-child{font-family:var(--fd);font-size:26px}
+td{white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+
+/* lookbook */
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad) 8px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.lk{flex:0 0 clamp(240px,26vw,340px);margin:0;scroll-snap-align:start}
+.lk img{aspect-ratio:4/5;object-fit:cover;border-radius:var(--r);width:100%;cursor:zoom-in}
+.lk figcaption{font-family:var(--fd);font-size:22px;font-style:italic;margin-top:10px;color:var(--taupe-d)}
+
+/* family */
+.family{background:var(--cocoa);color:var(--sand)}
+.family .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,96px);align-items:center}
+.family .eyebrow{color:var(--taupe)} .family h2 em{color:var(--linen)}
+.family img.mono{width:min(100%,360px);margin:auto}
+.family p{font-size:17px;line-height:1.75;color:var(--linen);max-width:560px}
+.sig{font-family:var(--fd);font-style:italic;font-size:28px;color:var(--ivory);margin-top:24px;line-height:1.25}
+.sig small{display:block;font-family:var(--fb);font-style:normal;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--taupe);margin-bottom:8px}
+
+/* contest */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,24px);margin-bottom:32px}
+.step{border:1px solid var(--line);border-radius:var(--r);padding:28px;background:#FBF8F4}
+.step b{font-family:var(--fd);font-size:56px;font-weight:300;color:var(--taupe);line-height:1;display:block;margin-bottom:18px}
+.step h4{margin:0 0 8px;font-size:17px;font-weight:600}
+.step p{margin:0;color:var(--muted);font-size:15px}
+.hash{font-family:var(--fd);font-style:italic;color:var(--taupe-d);font-size:1.15em}
+
+/* faq */
+.faq{display:grid;grid-template-columns:.7fr 1.3fr;gap:clamp(28px,5vw,80px)}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+details:first-child{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font-family:var(--fd);font-size:clamp(22px,2.2vw,28px);line-height:1.2}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--fb);font-weight:300;font-size:26px;color:var(--taupe-d);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin:12px 0 0;max-width:620px}
+
+/* footer */
+footer{background:var(--cocoa);color:var(--linen);padding:72px 0 120px;border-top:1px solid rgba(255,255,255,.08)}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:end}
+footer .brand span{color:var(--ivory)}
+footer nav{margin:0;flex-wrap:wrap} footer nav a{color:var(--linen)}
+footer small{display:block;font-size:12px;color:var(--taupe);margin-top:18px;line-height:1.7}
+
+/* mobile buy bar */
+.mbar{display:none}
+
+/* lightbox */
+.lbx{position:fixed;inset:0;z-index:90;background:rgba(30,24,20,.92);display:none;align-items:center;justify-content:center;padding:20px}
+.lbx.on{display:flex}
+.lbx img{max-width:100%;max-height:92vh;border-radius:12px;object-fit:contain}
+.lbx button{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:var(--ivory);font-size:22px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.noanim .rv{transition:none}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+
+/* ——— tablet & mobile ——— */
+@media (max-width:980px){
+  nav.main{display:none}
+  .chips{display:flex;gap:8px;overflow-x:auto;padding:0 var(--pad) 12px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chips a{flex:0 0 auto;text-decoration:none;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:7px 14px;color:var(--muted);background:var(--ivory)}
+  .bar{height:64px;gap:12px} .bar .lang{margin-left:auto}
+  .hero .wrap,.shade,.cut,.family .wrap,.faq,.quiz{grid-template-columns:1fr}
+  .arch{order:-1;justify-self:center;max-width:440px}
+  .arch .tag{left:12px}
+  .sets{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .family img.mono{width:180px;margin:0}
+}
+@media (max-width:640px){
+  body{font-size:15px}
+  .bar .btn{display:none}
+  .brand img{width:38px;height:38px} .brand span{font-size:19px}
+  .hero{padding-top:20px}
+  .hero h1{font-size:clamp(46px,13vw,64px)}
+  .cta{flex-direction:column}.cta .btn{width:100%}
+  .wm{display:none}
+  .ang{white-space:nowrap;padding:0 4px}
+  .stats .wrap{grid-template-columns:1fr 1fr;padding:0}
+  .stats div div{padding:22px 0;border-left:0}
+  .stats div div:nth-child(odd){border-right:1px solid var(--line)}
+  .stats div div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .sws{grid-template-columns:repeat(6,1fr);gap:8px;margin:24px 0}
+  .sw{padding:2px} .sw i{width:44px;height:44px} .sw span{font-size:10px}
+  .ang{font-size:12px;height:36px}
+  .spec div{grid-template-columns:1fr;gap:2px}
+  th,td{padding:12px 10px;font-size:14px} td:first-child{font-size:22px}
+  .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;gap:8px;background:color-mix(in srgb,var(--ivory) 90%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;padding:6px;box-shadow:0 18px 40px -18px rgba(58,47,41,.5);transform:translateY(140%);transition:transform .35s}
+  .mbar.on{transform:none}
+  .mbar .btn{flex:1;min-height:46px;font-size:13px}
+  footer{padding-bottom:140px}
+  footer .wrap{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="tick" aria-hidden="true"><div><span>Новая марка ITRÉS</span><b>✦</b><span>Бесшовные стринги · наборы по 3 шт.</span><b>✦</b><span>Станьте лицом ITRÉS — #ITRESmuse</span><b>✦</b><span>Размеры S · M · L</span><b>✦</b><span>Только на Wildberries</span><b>✦</b><span>Новая марка ITRÉS</span><b>✦</b><span>Бесшовные стринги · наборы по 3 шт.</span><b>✦</b><span>Станьте лицом ITRÉS — #ITRESmuse</span><b>✦</b><span>Размеры S · M · L</span><b>✦</b><span>Только на Wildberries</span><b>✦</b></div></div>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="ITRÉS"><img src="images/logo-taupe.png" alt=""><span>ITRÉS</span></a>
+    <nav class="main"><a href="#sets">Наборы</a><a href="#shades">Оттенки</a><a href="#cut">Крой и ткань</a><a href="#size">Размер</a><a href="#muse">Конкурс</a></nav>
+    <button class="lang" id="lang">EN</button>
+    <a class="btn" href="https://www.wildberries.ru/catalog/0/search.aspx?search=ITRES" target="_blank" rel="noopener">Купить на Wildberries</a>
+  </div>
+  <div class="chips"><a href="#sets">Наборы</a><a href="#shades">Оттенки</a><a href="#cut">Крой и ткань</a><a href="#size">Размер</a><a href="#muse">Конкурс</a><a href="#faq">Вопросы</a></div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <img class="wm" src="images/logo-taupe.png" alt="">
+  <div class="wrap">
+    <div class="hero-tx rv">
+      <h1><small>Новинка · наборы по 3 шт.</small>Невидимо под <em>любой</em> одеждой.</h1>
+      <p class="lead">Бесшовные стринги ITRÉS: лазерный срез, без бирок, мягкая хлопковая ластовица. Шесть оттенков, два набора по 3 шт.</p>
+      <div class="cta"><a class="btn" href="#sets">Выбрать набор</a><a class="btn ghost" href="#size">Подобрать размер</a></div>
+    </div>
+    <div class="arch rv">
+      <div class="ph"><img src="images/ed_taupe_hero.jpg" alt="ITRÉS Тауп" data-zoom></div>
+      <div class="tag"><img src="images/logo-taupe.png" alt=""><div><b>Тауп</b><span>Soft Collection</span></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="stats"><div class="wrap">
+  <div><b>0</b><span>швов и бирок</span></div>
+  <div><b>4-way</b><span>стрейч во все стороны</span></div>
+  <div><b>95%</b><span>хлопок в ластовице</span></div>
+  <div><b>S · M · L</b><span>три размера</span></div>
+</div></div>
+
+<section id="sets"><div class="wrap">
+  <div class="head rv"><div><p class="eyebrow">Наборы</p><h2>Два набора <em>по 3 шт.</em></h2></div>
+  <p class="muted">Каждый набор — три стринга одного кроя и одного размера в трёх оттенках. По одной штуке не продаём.</p></div>
+  <div class="sets rv"><article class="set">
+  <div class="set-im"><img loading="lazy" src="images/f_black.jpg" alt="" data-zoom><img loading="lazy" src="images/f_skin.jpg" alt="" data-zoom><img loading="lazy" src="images/f_white.jpg" alt="" data-zoom></div>
+  <div class="set-tx">
+    <p class="eyebrow">Набор из 3 шт.</p>
+    <h3>Basic Collection</h3>
+    <p class="dots"><i style="--c:#1E1B19"></i><i style="--c:#D6B294"></i><i style="--c:#F4F1EC"></i><span>Чёрный · Телесный · Белый</span></p>
+    <p class="muted">База для любого гардероба: чёрный, телесный и белый.</p>
+    <p class="meta">3 шт. · S / M / L</p>
+    <a class="btn" href="https://www.wildberries.ru/catalog/0/search.aspx?search=ITRES" target="_blank" rel="noopener">Купить на Wildberries</a>
+  </div></article><article class="set">
+  <div class="set-im"><img loading="lazy" src="images/f_pink.jpg" alt="" data-zoom><img loading="lazy" src="images/f_purple.jpg" alt="" data-zoom><img loading="lazy" src="images/f_taupe.jpg" alt="" data-zoom></div>
+  <div class="set-tx">
+    <p class="eyebrow">Набор из 3 шт.</p>
+    <h3>Soft Collection</h3>
+    <p class="dots"><i style="--c:#EBC3CB"></i><i style="--c:#CDB4D8"></i><i style="--c:#A38B78"></i><span>Розовый · Лиловый · Тауп</span></p>
+    <p class="muted">Мягкие оттенки для настроения: розовый, лиловый и тауп.</p>
+    <p class="meta">3 шт. · S / M / L</p>
+    <a class="btn" href="https://www.wildberries.ru/catalog/0/search.aspx?search=ITRES" target="_blank" rel="noopener">Купить на Wildberries</a>
+  </div></article></div>
+</div></section>
+
+<section id="shades" style="padding-top:0"><div class="wrap shade">
+  <div class="stage rv" id="stage">
+    <img id="shimg" src="images/ed_taupe_hero.jpg" alt="ITRÉS" data-zoom>
+    <div class="angs"><button class="ang on" data-a="hero">Спереди</button><button class="ang" data-a="back">Сзади</button><button class="ang" data-a="move">В движении</button><button class="ang" data-a="lounge">Образ</button></div>
+  </div>
+  <div class="rv">
+    <p class="eyebrow">Оттенки</p>
+    <h2>Шесть <em>оттенков.</em></h2>
+    <p class="muted" style="margin-top:18px">Нажмите на оттенок и ракурс. Нажмите на фото, чтобы увеличить.</p>
+    <div class="sws"><button class="sw" data-c="black" style="--c:#1E1B19" aria-label="Чёрный"><i></i><span>Чёрный</span></button><button class="sw" data-c="skin" style="--c:#D6B294" aria-label="Телесный"><i></i><span>Телесный</span></button><button class="sw" data-c="white" style="--c:#F4F1EC" aria-label="Белый"><i></i><span>Белый</span></button><button class="sw" data-c="pink" style="--c:#EBC3CB" aria-label="Розовый"><i></i><span>Розовый</span></button><button class="sw" data-c="purple" style="--c:#CDB4D8" aria-label="Лиловый"><i></i><span>Лиловый</span></button><button class="sw on" data-c="taupe" style="--c:#A38B78" aria-label="Тауп"><i></i><span>Тауп</span></button></div>
+    <p class="cur" id="cur">Тауп</p>
+    <p class="muted" id="curset" style="margin:0 0 26px">Soft Collection</p>
+    <a class="btn" href="https://www.wildberries.ru/catalog/0/search.aspx?search=ITRES" target="_blank" rel="noopener">Купить на Wildberries</a>
+  </div>
+</div></section>
+
+<section id="cut" style="padding-top:0"><div class="wrap cut">
+  <div class="cmp rv" id="cmp">
+    <img src="images/b_taupe.jpg" alt="">
+    <img class="top" src="images/f_taupe.jpg" alt="">
+    <span class="lb" style="left:16px">Спереди</span><span class="lb" style="right:16px">Сзади</span>
+    <div class="hand"></div>
+    <input type="range" min="0" max="100" value="50" aria-label="Спереди / Сзади">
+  </div>
+  <div class="rv">
+    <p class="eyebrow">Крой и ткань</p>
+    <h2>Один <em>цельный</em> крой.</h2>
+    <p class="muted" style="margin-top:18px">Потяните разделитель: спереди и сзади — один и тот же крой без швов и бирок.</p>
+    <dl class="spec">
+      <div><dt>Основная ткань</dt><dd>76% полиамид · 24% эластан</dd></div>
+      <div><dt>Ластовица</dt><dd>95% хлопок · 5% эластан</dd></div>
+      <div><dt>Крой</dt><dd>Бесшовный, лазерный срез, без бирок</dd></div>
+      <div><dt>Размеры</dt><dd>S · M · L — набор из 3 шт.</dd></div>
+      <div><dt>Уход</dt><dd>Деликатная стирка 30 °C в мешке</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<section class="size" id="size"><div class="wrap">
+  <div class="head rv"><div><p class="eyebrow">Размер</p><h2>Подбор <em>за 60 секунд.</em></h2></div>
+  <p class="muted">Если вы между размерами, берите больший — модель сидит плотно.</p></div>
+  <div class="quiz rv">
+    <div class="qs">
+      <div class="q" data-q="h"><p>1. Обхват бёдер</p><div class="opts"><button class="opt" data-v="S">90–98 см</button><button class="opt" data-v="M">99–103 см</button><button class="opt" data-v="L">104–108 см</button></div></div>
+      <div class="q" data-q="w"><p>2. Что вы чаще носите?</p><div class="opts"><button class="opt" data-v="b">Светлое и облегающее</button><button class="opt" data-v="b">Тёмное</button><button class="opt" data-v="x">Всё подряд</button></div></div>
+      <div class="q" data-q="m"><p>3. Какое настроение?</p><div class="opts"><button class="opt" data-v="b">Незаметность</button><button class="opt" data-v="s">Нежность</button></div></div>
+    </div>
+    <div class="res">
+      <img class="bg" src="images/logo-ivory.png" alt="">
+      <div><div class="k">Ваш размер</div><div class="v" id="rsize">—</div></div>
+      <div><div class="k">Ваш набор</div><div class="s" id="rset">Ответьте на три вопроса</div></div>
+      <a class="btn" href="https://www.wildberries.ru/catalog/0/search.aspx?search=ITRES" target="_blank" rel="noopener">Купить на Wildberries</a>
+    </div>
+  </div>
+  <table class="rv"><thead><tr><th>Размер</th><th>RU</th><th>Талия, см</th><th>Бёдра, см</th></tr></thead>
+  <tbody><tr><td>S</td><td>42–44</td><td>63–71</td><td>90–98</td></tr><tr><td>M</td><td>46</td><td>72–76</td><td>99–103</td></tr><tr><td>L</td><td>48</td><td>77–81</td><td>104–108</td></tr></tbody></table>
+  <p class="note">Три размера: S, M, L. Продаются только наборами по 3 шт. одного размера.</p>
+</div></section>
+
+<section id="muses"><div class="wrap head rv"><div><p class="eyebrow">Героини</p><h2>Шесть <em>героинь.</em></h2></div><p class="muted">Нажмите на кадр, чтобы открыть оттенок целиком.</p></div>
+  <div class="rail rv"><figure class="lk"><img loading="lazy" src="images/ed_black_lounge.jpg" alt="ITRÉS Чёрный" data-zoom><figcaption>Чёрный</figcaption></figure><figure class="lk"><img loading="lazy" src="images/ed_skin_move.jpg" alt="ITRÉS Телесный" data-zoom><figcaption>Телесный</figcaption></figure><figure class="lk"><img loading="lazy" src="images/ed_white_hero.jpg" alt="ITRÉS Белый" data-zoom><figcaption>Белый</figcaption></figure><figure class="lk"><img loading="lazy" src="images/ed_pink_lounge.jpg" alt="ITRÉS Розовый" data-zoom><figcaption>Розовый</figcaption></figure><figure class="lk"><img loading="lazy" src="images/ed_purple_move.jpg" alt="ITRÉS Лиловый" data-zoom><figcaption>Лиловый</figcaption></figure><figure class="lk"><img loading="lazy" src="images/ed_taupe_hero.jpg" alt="ITRÉS Тауп" data-zoom><figcaption>Тауп</figcaption></figure></div>
+</section>
+
+<section class="family" id="family"><div class="wrap">
+  <img class="mono rv" src="images/logo-ivory.png" alt="ITRÉS">
+  <div class="rv">
+    <p class="eyebrow">Семья</p>
+    <h2>Семейная <em>марка.</em></h2>
+    <p style="margin-top:28px">ITRÉS — совместный проект турецко-российской семьи. Мы хорошо понимаем, что такое качество и что действительно нужно женщине каждый день.</p>
+    <p>Поэтому мы выбираем не тренды, а комфорт: качественные материалы, бесшовный крой и продуманные детали, которые не видно, но чувствуется.</p>
+    <div class="sig"><small>Москва · Стамбул</small>С любовью,<br>Людмила Алтен и Айтуг Алтен</div>
+  </div>
+</div></section>
+
+<section id="muse"><div class="wrap">
+  <div class="head rv"><div><p class="eyebrow">Конкурс</p><h2>Стань лицом <em>ITRÉS.</em></h2></div>
+  <p class="muted">ITRÉS — новая марка, и нам нужны настоящие лица. Покупайте набор, делитесь фото и станьте моделью ITRÉS.</p></div>
+  <div class="steps rv">
+    <div class="step"><b>01</b><h4>Купите набор</h4><p>Любой набор ITRÉS из 3 шт. на Wildberries.</p></div>
+    <div class="step"><b>02</b><h4>Поделитесь фото</h4><p>Фото в образе с хэштегом #ITRESmuse или отзыв с фото на WB.</p></div>
+    <div class="step"><b>03</b><h4>Станьте лицом ITRÉS</h4><p>Мы выберем героинь: профессиональная съёмка для марки и подарки.</p></div>
+  </div>
+  <p class="note rv">Даты и правила — скоро · участие 18+ · фото публикуются только с вашего согласия</p>
+</div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap faq">
+  <div class="rv"><p class="eyebrow">Вопросы</p><h2>Частые <em>вопросы.</em></h2></div>
+  <div class="rv">
+    <details open><summary>Видно ли бельё под облегающей одеждой?</summary><p>Нет: края обработаны лазером, без швов и резинок, поэтому линия не читается даже под тонким трикотажем.</p></details>
+    <details><summary>Можно купить по одной штуке?</summary><p>Нет: ITRÉS продаётся только наборами из 3 стрингов одного размера — Basic или Soft.</p></details>
+    <details><summary>Где купить?</summary><p>Все наборы продаются на Wildberries.</p></details>
+    <details><summary>Как подобрать размер?</summary><p>Ориентируйтесь на обхват бёдер. Если вы между размерами, берите больший.</p></details>
+    <details><summary>Как ухаживать?</summary><p>Деликатная стирка при 30 °C в мешке для белья, без отбеливателя и сушки в машине.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div>
+    <a class="brand" href="#top"><img src="images/logo-ivory.png" alt=""><span>ITRÉS</span></a>
+    <small>Бесшовное бельё · Москва<br>Импортёр: ИП Алтен Людмила Александровна, 400029, Волгоград</small>
+  </div>
+  <nav><a href="#sets">Наборы</a><a href="#shades">Оттенки</a><a href="#size">Размер</a><a href="https://www.wildberries.ru/catalog/0/search.aspx?search=ITRES" target="_blank" rel="noopener">Wildberries ↗</a></nav>
+</div></footer>
+
+<div class="mbar" id="mbar"><a class="btn ghost" href="#size">Размер</a><a class="btn" href="https://www.wildberries.ru/catalog/0/search.aspx?search=ITRES" target="_blank" rel="noopener">Купить</a></div>
+<div class="lbx" id="lbx"><img alt=""><button aria-label="Закрыть">×</button></div>
+
+<script>
+(function(){
+  var EN={"3 шт. · S / M / L": "3 pcs · S / M / L", "Закрыть": "Close", "76% полиамид · 24% эластан": "76% polyamide · 24% elastane", "90–98 см": "90–98 cm", "99–103 см": "99–103 cm", "104–108 см": "104–108 cm", "Талия, см": "Waist, cm", "ITRÉS — совместный проект турецко-российской семьи. Мы хорошо понимаем, что такое качество и что действительно нужно женщине каждый день.": "ITRÉS is a joint venture of a Turkish–Russian family. We know what quality means and what a woman really needs every day.", "Поэтому мы выбираем не тренды, а комфорт: качественные материалы, бесшовный крой и продуманные детали, которые не видно, но чувствуется.": "So we choose comfort over trends: quality materials, a seamless cut and thoughtful details you can't see but can feel.", "Москва · Стамбул": "Moscow · Istanbul", "С любовью,": "With love,", "Людмила Алтен и Айтуг Алтен": "Liudmila Alten & Aytug Alten", "Импортёр: ИП Алтен Людмила Александровна, 400029, Волгоград": "Importer: IE Alten Liudmila Aleksandrovna, 400029, Volgograd", "О марке": "About", "05 / Семья": "05 / Family", "01 / Оттенки": "01 / Shades", "02 / Крой": "02 / Cut", "03 / Эластичность": "03 / Stretch", "06 / Конкурс": "06 / Contest", "07 / Наборы": "07 / Sets", "08 / Размер": "08 / Size", "09 / FAQ": "09 / FAQ", "Семейная марка.": "A family brand.", "Новая марка ITRÉS": "New brand ITRÉS", "Бесшовные стринги · наборы по 3 шт.": "Seamless thongs · sets of 3", "Станьте лицом ITRÉS — #ITRESmuse": "Become the face of ITRÉS — #ITRESmuse", "Делитесь фото — выигрывайте подарки": "Share a photo — win gifts", "Размеры S · M · L": "Sizes S · M · L", "Только на Wildberries": "Only on Wildberries", "Новая марка · наборы по 3 шт. · S M L": "New brand · sets of 3 · S M L", "Оттенки": "Shades", "Наборы": "Sets", "Размер": "Size", "Стань лицом ITRÉS": "Be the face of ITRÉS", "Ноль швов.": "Zero seams.", "Ноль бирок.": "Zero tags.", "Новая марка бесшовного белья. Одна форма, шесть цветов, два набора по 3 шт.": "A new seamless lingerie brand. One shape, six shades, two sets of 3.", "Найти свой набор →": "Find your set →", "Белый — образ": "White — look", "Чёрный — образ": "Black — look", "Лиловый": "Lilac", "Тауп": "Taupe", "01 Чёрный": "01 Black", "02 Телесный": "02 Nude", "03 Белый": "03 White", "04 Розовый": "04 Pink", "05 Лиловый": "05 Lilac", "06 Тауп": "06 Taupe", "02 / Оттенки": "02 / Shades", "Шесть цветов.": "Six shades.", "Выберите оттенок и ракурс: каждый цвет снят на своей модели. Все оттенки продаются в наборах по 3 шт.": "Pick a shade and an angle: each colour is shot on its own model. All shades are sold in sets of 3.", "Оттенок": "Shade", "Купить набор на WB ↗": "Buy the set on WB ↗", "Мой размер": "My size", "Основная ткань": "Main fabric", "[СОСТАВ ОСНОВНОЙ ТКАНИ]": "[MAIN FABRIC COMPOSITION]", "Ластовица (внутренний слой)": "Gusset (inner layer)", "95% хлопок · 5% эластан": "95% cotton · 5% elastane", "Крой": "Cut", "Бесшовный, лазерный срез, без бирок": "Seamless, laser-cut, no tags", "Размеры": "Sizes", "S · M · L — набор из 3 шт.": "S · M · L — set of 3", "Уход": "Care", "Деликатная стирка 30 °C в мешке": "Gentle wash 30 °C in a bag", "03 / Крой": "03 / Cut", "Спереди = сзади.": "Front = back.", "Потяните разделитель: спереди и сзади — один и тот же цельный крой без швов и бирок. Лазерный срез не оставляет линий под одеждой.": "Drag the divider: front and back are one continuous cut with no seams or tags. The laser-cut edge leaves no lines under clothes.", "Оттенок для сравнения": "Shade to compare", "Вид спереди": "Front view", "Вид сзади": "Back view", "Спереди": "Front", "Сзади": "Back", "Спереди или сзади": "Front or back", "Рука растягивает пояс стрингов: ткань тянется": "A hand stretches the thong waistband: the fabric stretches", "03б / Эластичность": "03b / Stretch", "Тянется. Держит.": "Stretches. Holds.", "Ткань тянется во все стороны и сразу возвращает форму: сидит плотно, но не давит и не врезается. Мягкая ластовица из хлопка (95% хлопок, 5% эластан) дышит весь день.": "The fabric stretches in every direction and springs right back: a snug fit that never pinches or digs in. The soft cotton gusset (95% cotton, 5% elastane) breathes all day.", "стрейч во все стороны": "stretch every way", "хлопок в ластовице": "cotton gusset", "швов и бирок": "seams & tags", "04 / Модели": "04 / Models", "Шесть героинь.": "Six muses.", "Нажмите на кадр, чтобы открыть оттенок целиком.": "Tap a frame to open the full shade.", "05 / Конкурс": "05 / Contest", "Стань лицом ITRÉS.": "Be the face of ITRÉS.", "ITRÉS — новая марка, и нам нужны настоящие лица. Покупайте набор, делитесь фото — и станьте моделью ITRÉS.": "ITRÉS is a new brand, and we want real faces. Buy a set, share a photo — and become an ITRÉS model.", "Купите набор": "Buy a set", "Любой набор ITRÉS из 3 шт. на Wildberries.": "Any ITRÉS set of 3 on Wildberries.", "Поделитесь фото": "Share a photo", "Опубликуйте фото в комплекте или в образе с ним с хэштегом": "Post a photo in the set, or styled with it, with the hashtag", "или оставьте отзыв с фото на WB.": "or leave a photo review on WB.", "Станьте лицом ITRÉS": "Become the face of ITRÉS", "Мы выберем героинь: профессиональная съёмка для марки и подарки от ITRÉS.": "We will pick our heroines: a professional shoot for the brand and gifts from ITRÉS.", "Призы": "Prizes", "Съёмка для ITRÉS · [ПОДАРКИ] · [КОЛ-ВО] победительниц": "An ITRÉS shoot · [GIFTS] · [NUMBER] winners", "Приём фото до [ДАТА] · итоги [ДАТА] · участие 18+ · фото публикуются только с вашего согласия ·": "Photos until [DATE] · results [DATE] · 18+ only · photos are published only with your consent ·", "полные правила акции": "full contest rules", "Купить набор и участвовать ↗": "Buy a set and enter ↗", "05 / Наборы": "05 / Sets", "Два набора.": "Two sets.", "Каждый набор — три стринга одного кроя в трёх оттенках.": "Each set is three thongs of the same cut in three shades.", "Набор из 3 шт.": "Set of 3", "Чёрный, телесный и белый: база, которая работает с любым гардеробом.": "Black, nude and white: the base that works with any wardrobe.", "[ЦЕНА] ₽": "[PRICE] ₽", "Купить на WB ↗": "Buy on WB ↗", "Розовый, лиловый и тауп: мягкие оттенки для настроения.": "Pink, lilac and taupe: soft shades for every mood.", "06 / Размер": "06 / Size", "Подбор за 60 с.": "Your fit in 60 s.", "Три вопроса — и мы подскажем размер (S, M или L) и набор из трёх стрингов.": "Three questions — and we suggest your size (S, M or L) and a set of three thongs.", "1. Обхват бёдер": "1. Hips", "86–94 см": "86–94 cm", "94–102 см": "94–102 cm", "102–110 см": "102–110 cm", "2. Что вы чаще носите?": "2. What do you wear most?", "Светлое и облегающее": "Light & fitted", "Тёмное": "Dark", "Всё подряд": "A bit of everything", "3. Какое настроение?": "3. What mood?", "Незаметность": "Invisible", "Нежность": "Soft", "Бёдра, см": "Hips, cm", "Три размера: S, M, L. Продаются только наборами по 3 шт. одного размера.": "Three sizes: S, M, L. Sold only in sets of 3 of one size.", "Вопросы": "FAQ", "Видно ли бельё под облегающей одеждой?": "Does it show under fitted clothes?", "Нет: края обработаны лазером, без швов и резинок, поэтому линия не читается даже под тонким трикотажем.": "No: laser-cut edges with no seams or elastic, so no line shows even under thin knits.", "Можно купить по одной штуке?": "Can I buy a single piece?", "Нет: ITRÉS продаётся только наборами из 3 стрингов одного размера — Basic (чёрный, телесный, белый) или Soft (розовый, лиловый, тауп).": "No: ITRÉS is sold only in sets of 3 thongs of one size — Basic (black, nude, white) or Soft (pink, lilac, taupe).", "Где купить?": "Where to buy?", "Все наборы продаются на Wildberries — кнопки на этой странице ведут прямо в магазин ITRÉS.": "All sets are sold on Wildberries — the buttons on this page lead straight to the ITRÉS store.", "Как подобрать размер?": "How do I pick a size?", "Ориентируйтесь на обхват бёдер в таблице выше. Размеров три: S, M и L. Если вы между размерами, берите больший — модель сидит плотно.": "Use your hip measurement in the table above. There are three sizes: S, M and L. If you are between sizes, take the larger one — the fit is snug.", "Как ухаживать?": "How to care?", "Деликатная стирка при 30 °C в мешке для белья, без отбеливателя и сушки в машине.": "Gentle wash at 30 °C in a laundry bag, no bleach, no tumble dry.", "Бесшовное бельё · Москва": "Seamless lingerie · Moscow", "Чёрный": "Black", "Телесный": "Nude", "Белый": "White", "Розовый": "Pink", "Классика, которая подходит ко всему.": "A classic that goes with everything.", "Незаметный тон под светлую одежду.": "An invisible tone under light clothes.", "Чистый, свежий базовый оттенок.": "A clean, fresh basic shade.", "Мягкий пудровый оттенок.": "A soft powdery shade.", "Нежная сирень на каждый день.": "A gentle lilac for every day.", "Тёплый фирменный тон ITRÉS.": "The warm ITRÉS signature tone.", "Входит в Basic Collection": "Part of the Basic Collection", "Входит в Soft Collection": "Part of the Soft Collection", "Образ": "Look", "В движении": "In motion", "Отдых": "Lounge", "Ваш результат": "Your result", "набор из 3 шт.": "set of 3", "Ваш главный оттенок —": "Your key shade:", "Купить": "Buy", "на WB ↗": "on WB ↗", "RU": "RU", "Новинка · наборы по 3 шт.": "New · sets of 3", "Бесшовное бельё": "Seamless lingerie", "Невидимо под любой одеждой.": "Invisible under anything.", "Бесшовные стринги ITRÉS: лазерный срез, без бирок, мягкая хлопковая ластовица. Шесть оттенков, два набора по 3 шт.": "ITRÉS seamless thongs: laser-cut edges, no tags, a soft cotton gusset. Six shades, two sets of 3.", "Выбрать набор": "Choose a set", "Подобрать размер": "Find my size", "три размера": "three sizes", "Два набора по 3 шт.": "Two sets of 3.", "Каждый набор — три стринга одного кроя и одного размера в трёх оттенках. По одной штуке не продаём.": "Each set is three thongs of one cut and one size in three shades. Not sold individually.", "База для любого гардероба: чёрный, телесный и белый.": "The base for any wardrobe: black, nude and white.", "Мягкие оттенки для настроения: розовый, лиловый и тауп.": "Soft shades for your mood: pink, lilac and taupe.", "Купить на Wildberries": "Buy on Wildberries", "Шесть оттенков.": "Six shades.", "Нажмите на оттенок и ракурс. Нажмите на фото, чтобы увеличить.": "Tap a shade and an angle. Tap the photo to zoom.", "Крой и ткань": "Cut & fabric", "Один цельный крой.": "One seamless cut.", "Потяните разделитель: спереди и сзади — один и тот же крой без швов и бирок.": "Drag the divider: front and back are one cut with no seams or tags.", "Ластовица": "Gusset", "Подбор за 60 секунд.": "Your size in 60 seconds.", "Ваш размер": "Your size", "Ваш набор": "Your set", "Ответьте на три вопроса": "Answer three questions", "Если вы между размерами, берите больший — модель сидит плотно.": "Between sizes? Take the larger one — the fit is snug.", "Героини": "Muses", "Семья": "Family", "Конкурс": "Contest", "ITRÉS — новая марка, и нам нужны настоящие лица. Покупайте набор, делитесь фото и станьте моделью ITRÉS.": "ITRÉS is a new brand and we want real faces. Buy a set, share a photo and become an ITRÉS model.", "Фото в образе с хэштегом #ITRESmuse или отзыв с фото на WB.": "A photo of your look with #ITRESmuse, or a photo review on WB.", "Мы выберем героинь: профессиональная съёмка для марки и подарки.": "We pick our muses: a professional shoot for the brand and gifts.", "Даты и правила — скоро · участие 18+ · фото публикуются только с вашего согласия": "Dates and rules coming soon · 18+ · photos published only with your consent", "Частые вопросы.": "Questions.", "Нет: ITRÉS продаётся только наборами из 3 стрингов одного размера — Basic или Soft.": "No: ITRÉS is sold only in sets of 3 thongs of one size — Basic or Soft.", "Все наборы продаются на Wildberries.": "All sets are sold on Wildberries.", "Ориентируйтесь на обхват бёдер. Если вы между размерами, берите больший.": "Go by your hip measurement. Between sizes, take the larger one.", "Невидимо под": "Invisible under", "любой": "any", "одеждой.": "clothes.", "Два набора": "Two sets", "по 3 шт.": "of 3.", "Шесть": "Six", "оттенков.": "shades.", "героинь.": "muses.", "Один": "One", "цельный": "seamless", "крой.": "cut.", "Подбор": "Your size", "за 60 секунд.": "in 60 seconds.", "Семейная": "A family", "марка.": "brand.", "Стань лицом": "Be the face of", "Частые": "Common", "вопросы.": "questions.", "Чёрный · Телесный · Белый": "Black · Nude · White", "Розовый · Лиловый · Тауп": "Pink · Lilac · Taupe", "Wildberries ↗": "Wildberries ↗", "Новая марка": "New brand"}, SHN={"black": ["Чёрный", "Black"], "skin": ["Телесный", "Nude"], "white": ["Белый", "White"], "pink": ["Розовый", "Pink"], "purple": ["Лиловый", "Lilac"], "taupe": ["Тауп", "Taupe"]}, lang='ru';
+  var SET={black:'Basic Collection',skin:'Basic Collection',white:'Basic Collection',pink:'Soft Collection',purple:'Soft Collection',taupe:'Soft Collection'};
+  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+
+  // shades × angles
+  var c='taupe', a='hero', img=$('#shimg');
+  function show(){
+    img.style.opacity=0;
+    var n=new Image(); n.onload=function(){img.src=n.src;img.style.opacity=1}; n.src='images/ed_'+c+'_'+a+'.jpg';
+    $('#cur').textContent=SHN[c][lang==='ru'?0:1]; $('#curset').textContent=SET[c];
+  }
+  $$('.sw').forEach(function(b){b.onclick=function(){$$('.sw').forEach(function(x){x.classList.remove('on')});b.classList.add('on');c=b.dataset.c;show()}});
+  $$('.ang').forEach(function(b){b.onclick=function(){$$('.ang').forEach(function(x){x.classList.remove('on')});b.classList.add('on');a=b.dataset.a;show()}});
+
+  // front/back
+  var cmp=$('#cmp'), r=$('input',cmp);
+  r.oninput=function(){cmp.style.setProperty('--x',r.value+'%')};
+
+  // size quiz
+  var ans={};
+  $$('.q').forEach(function(q){$$('.opt',q).forEach(function(o){o.onclick=function(){
+    $$('.opt',q).forEach(function(x){x.classList.remove('on')});o.classList.add('on');ans[q.dataset.q]=o.dataset.v;calc()}})});
+  function calc(){
+    if(ans.h)$('#rsize').textContent=ans.h;
+    if(ans.w||ans.m){
+      var soft=(ans.m==='s')||(ans.w==='x'&&ans.m!=='b');
+      $('#rset').textContent=soft?'Soft Collection':'Basic Collection';
+    }
+  }
+
+  // lightbox
+  var lb=$('#lbx');
+  document.addEventListener('click',function(e){var t=e.target;
+    if(t.matches&&t.matches('img[data-zoom]')){$('img',lb).src=t.currentSrc||t.src;lb.classList.add('on');document.body.style.overflow='hidden'}
+    else if(lb.classList.contains('on')&&(t===lb||t.tagName==='BUTTON'&&lb.contains(t))){lb.classList.remove('on');document.body.style.overflow=''}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){lb.classList.remove('on');document.body.style.overflow=''}});
+
+  // reveal
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+    $$('.rv').forEach(function(el){io.observe(el)});
+  } else $$('.rv').forEach(function(el){el.classList.add('in')});
+
+  // mobile buy bar after hero
+  var mbar=$('#mbar');
+  function onScroll(){mbar.classList.toggle('on',window.scrollY>window.innerHeight*.7)}
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  // RU / EN
+  var nodes=[], w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null), n;
+  while(n=w.nextNode()){var t=n.nodeValue.trim(); if(t&&EN[t])nodes.push([n,n.nodeValue,t]);}
+  $('#lang').onclick=function(){
+    lang=lang==='ru'?'en':'ru'; this.textContent=lang==='ru'?'EN':'RU'; document.documentElement.lang=lang;
+    nodes.forEach(function(x){x[0].nodeValue=lang==='ru'?x[1]:x[1].replace(x[2],EN[x[2]])});
+    $('#cur').textContent=SHN[c][lang==='ru'?0:1];
+    var r2=$('#rset'); if(r2.textContent==='Answer three questions'||r2.textContent==='Ответьте на три вопроса')r2.textContent=lang==='ru'?'Ответьте на три вопроса':'Answer three questions';
+  };
+})();
+</script>
+</body>
+</html>
